@@ -1,0 +1,3 @@
+numpy>=1.24
+scipy>=1.11   # provides scipy.optimize.milp (HiGHS) — the MIP solver
+matplotlib>=3.7
